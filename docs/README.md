@@ -3,18 +3,16 @@ pageLayout: home
 config:
   - type: hero
     full: true
-    forceDark: true
-    effect: lightning
     hero:
-      name: Theme Plume
-      tagline: VuePress Next Theme
-      text: 一个简约的，功能丰富的 vuepress 文档&博客 主题
+      name: Mcenahle Game
+      tagline: 一款受到 DDLC 启发而制作的游戏。
+      text: 游戏引擎：Ren'Py
       actions:
         - theme: brand
-          text: 博客
-          link: /blog/
+          text: 了解本游戏
+          link: /docs/get-started/
         - theme: alt
-          text: Github →
-          link: https://github.com/pengzhanbo/vuepress-theme-plume
+          text: 更新日志和开发博客
+          link: /blog/
 title: Home
 ---
