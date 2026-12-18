@@ -1,33 +1,21 @@
 ---
 home: true
-title: Home
-heroImage: https://vuejs.press/images/hero.png
+title: 首页
+heroImage: /icon.ico
 actions:
-  - text: Get Started
-    link: /get-started.html
+  - text: 了解该游戏的开发背景
+    link: /background-of-dev/
     type: primary
 
-  - text: Introduction
-    link: https://vuejs.press/guide/introduction.html
+  - text: 下载游戏
+    link: /download/
     type: secondary
 
 features:
-  - title: Simplicity First
-    details: Minimal setup with markdown-centered project structure helps you focus on writing.
-  - title: Vue-Powered
-    details: Enjoy the dev experience of Vue, use Vue components in markdown, and develop custom themes with Vue.
-  - title: Performant
-    details: VuePress generates pre-rendered static HTML for each page, and runs as an SPA once a page is loaded.
-  - title: Themes
-    details: Providing a default theme out of the box. You can also choose a community theme or create your own one.
-  - title: Plugins
-    details: Flexible plugin API, allowing plugins to provide lots of plug-and-play features for your site.
-  - title: Bundlers
-    details: Default bundler is Vite, while Webpack is also supported. Choose the one you like!
+  - title: 一个 ren'py 的视觉小说游戏
+    details: 没有 DDLC 的心理恐怖。
+  - title: 持续开发中的游戏
+    details: 目前已经支持在 Windows、Linux、Android 上运行。
 
-footer: MIT Licensed | Copyright © 2018-present VuePress Community
+footer: 游戏以 GPL-3.0 开源 | 网站保留所有权利：Copyright © 2026 mcenahle.
 ---
-
-This is the content of home page. Check [Home Page Docs][default-theme-home] for more details.
-
-[default-theme-home]: https://vuejs.press/reference/default-theme/frontmatter.html#home-page
