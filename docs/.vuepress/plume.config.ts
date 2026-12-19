@@ -24,6 +24,9 @@ export default defineThemeConfig({
   docsDir: "docs",
   outline: [2, 6],
 
+  lastUpdated: false,
+  contributors: false,
+
   social: [{ icon: "github", link: "/" }],
 
   /**
