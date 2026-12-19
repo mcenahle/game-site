@@ -21,8 +21,8 @@ export default defineUserConfig({
 
   head: [["link", { rel: "icon", type: "image/ico", href: "/favicon.ico" }]],
 
-  lastUpdated: false;
-  contributors: false;
+  lastUpdated: false,
+  contributors: false,
 
   bundler: viteBundler(),
   shouldPrefetch: false,
