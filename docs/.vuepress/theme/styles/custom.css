@@ -26,6 +26,8 @@
   --vp-local-nav-bg-color: #fff; /* 页面内导航栏 */
   --vp-sidebar-bg-color: #f6f6f7; /* 侧边栏背景 */
   --vp-code-block-bg: #f6f8fa; /* 代码块背景 */
+
+  --link: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1em' height='1em' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M21 9a1 1 0 0 1-2 0V6.414l-5.293 5.293a.999.999 0 1 1-1.414-1.414L17.586 5H15a1 1 0 0 1 0-2h5a.997.997 0 0 1 1 1ZM10 6H7a.997.997 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-3a1 1 0 0 1 2 0v3a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h3a1 1 0 0 1 0 2'%2F%3E%3C%2Fsvg%3E");
 }
 
 [data-theme="dark"] {
@@ -70,11 +72,15 @@ a:focus,
   .vp-doc a[href*="://"],
   .vp-doc a[target="_blank"]
 )::after {
-  --icon: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1em' height='1em' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M21 9a1 1 0 0 1-2 0V6.414l-5.293 5.293a.999.999 0 1 1-1.414-1.414L17.586 5H15a1 1 0 0 1 0-2h5a.997.997 0 0 1 1 1ZM10 6H7a.997.997 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-3a1 1 0 0 1 2 0v3a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h3a1 1 0 0 1 0 2'%2F%3E%3C%2Fsvg%3E");
+  --icon: var(--link);
   width: 16px;
   height: 14px;
   margin-top: -1px;
   margin-left: 4px;
+}
+
+.vpi-external-link {
+  --icon: var(--link);
 }
 
 pre {
