@@ -14,5 +14,5 @@ config:
         - theme: alt
           text: 更新日志和开发博客
           link: /blog/
-title: Home
+title: 首页
 ---
