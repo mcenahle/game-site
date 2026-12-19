@@ -4,8 +4,6 @@ createTime: 2026/12/18
 permalink: /docs/get-started/
 ---
 
-# 该游戏的开发背景
-
 一款受到 [DDLC](https://ddlc.moe/) 启发而制作的游戏。游戏引擎：[Ren'Py](https://renpy.org)。
 
 ## 从 DDLC 学到了什么
