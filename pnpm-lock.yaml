@@ -11,6 +11,9 @@ importers:
       '@vuepress/bundler-vite':
         specifier: 2.0.0-rc.33
         version: 2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3)
+      '@vuepress/plugin-redirect':
+        specifier: 2.0.0-rc.144
+        version: 2.0.0-rc.144(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(typescript@6.0.3)(vuepress@2.0.0-rc.33(@vue/compiler-sfc@3.5.48)(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(rolldown@1.5.1)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12))(vue@3.5.48(typescript@6.0.3)))
       http-server:
         specifier: ^14.1.1
         version: 14.1.1
@@ -774,6 +777,12 @@ packages:
 
   '@vuepress/plugin-reading-time@2.0.0-rc.144':
     resolution: {integrity: sha512-3jVFaaF3A9yUbUWqImaqIphRx8zJyNi6JiOPblX4v8pnomflc8vCOl/c2vB+0kbpj+CyMxBLIBe2/AoVpJuZAA==}
+    peerDependencies:
+      vuepress: 2.0.0-rc.33
+
+  '@vuepress/plugin-redirect@2.0.0-rc.144':
+    resolution: {integrity: sha512-xFL5IDwhJoVQzZNBrCPAGloRy8sgrV/WLlED8dpFi2jWW6GKGZfzirtEwTUIpwDgwVGfm/SGMggiGtIa3vHWpQ==}
+    hasBin: true
     peerDependencies:
       vuepress: 2.0.0-rc.33
 
@@ -3275,6 +3284,19 @@ snapshots:
   '@vuepress/plugin-reading-time@2.0.0-rc.144(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(typescript@6.0.3)(vuepress@2.0.0-rc.33(@vue/compiler-sfc@3.5.48)(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(rolldown@1.5.1)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12))(vue@3.5.48(typescript@6.0.3)))':
     dependencies:
       '@vuepress/helper': 2.0.0-rc.144(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(typescript@6.0.3)(vuepress@2.0.0-rc.33(@vue/compiler-sfc@3.5.48)(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(rolldown@1.5.1)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12))(vue@3.5.48(typescript@6.0.3)))
+      vue: 3.5.48(typescript@6.0.3)
+      vuepress: 2.0.0-rc.33(@vue/compiler-sfc@3.5.48)(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(rolldown@1.5.1)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12))(vue@3.5.48(typescript@6.0.3))
+    transitivePeerDependencies:
+      - '@vuepress/bundler-rspack'
+      - '@vuepress/bundler-vite'
+      - '@vuepress/bundler-webpack'
+      - typescript
+
+  '@vuepress/plugin-redirect@2.0.0-rc.144(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(typescript@6.0.3)(vuepress@2.0.0-rc.33(@vue/compiler-sfc@3.5.48)(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(rolldown@1.5.1)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12))(vue@3.5.48(typescript@6.0.3)))':
+    dependencies:
+      '@vuepress/helper': 2.0.0-rc.144(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(typescript@6.0.3)(vuepress@2.0.0-rc.33(@vue/compiler-sfc@3.5.48)(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(rolldown@1.5.1)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12))(vue@3.5.48(typescript@6.0.3)))
+      '@vueuse/core': 15.1.0(vue@3.5.48(typescript@6.0.3))
+      commander: 15.1.0
       vue: 3.5.48(typescript@6.0.3)
       vuepress: 2.0.0-rc.33(@vue/compiler-sfc@3.5.48)(@vuepress/bundler-vite@2.0.0-rc.33(@types/node@26.6.12)(@vue/compiler-sfc@3.5.48)(typescript@6.0.3))(rolldown@1.5.1)(typescript@6.0.3)(vite@8.4.4(@types/node@26.6.12))(vue@3.5.48(typescript@6.0.3))
     transitivePeerDependencies:

@@ -15,6 +15,7 @@
   },
   "devDependencies": {
     "@vuepress/bundler-vite": "2.0.0-rc.33",
+    "@vuepress/plugin-redirect": "2.0.0-rc.144",
     "http-server": "^14.1.1",
     "typescript": "^6.0.3",
     "vue": "^3.5.43",
