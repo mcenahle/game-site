@@ -25,6 +25,8 @@ export default defineUserConfig({
   lastUpdated: false,
   contributors: false,
 
+  llmstxt: true,
+
   bundler: viteBundler(),
   shouldPrefetch: false,
 
