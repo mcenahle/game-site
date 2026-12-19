@@ -31,6 +31,7 @@ const blog = defineCollection({
   dir: "blog",
   title: "博客",
   link: "/blog/",
+  social: [{ icon: "github", link: "https://github.com/mcenahle" }],
 });
 
 const demoDoc = defineCollection({
