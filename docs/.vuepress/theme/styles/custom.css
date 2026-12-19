@@ -1,51 +1,78 @@
 :root {
-  /** Brand Colors / 主题颜色 */
+  /**
+   * 主题色
+   * -------------------------------------------------------------------------- */
 
-  /*
-  --vp-c-brand-1: #5086a1;
-  --vp-c-brand-2: #6aa1b7;
-  --vp-c-brand-3: #8cccd5;
-  --vp-c-brand-soft: rgba(131, 208, 218, 0.314);
-  */
+  --vp-c-brand-1: rgb(27, 144, 194); /* 链接颜色、强调色 */
+  --vp-c-brand-2: rgb(13, 114, 165); /* 链接、按钮 hover 颜色 */
+  --vp-c-brand-3: rgb(13, 74, 104); /* 背景色、边框色 */
+  --vp-c-brand-soft: rgba(152, 224, 255, 0.28); /* 辅助色 */
 
-  /** Background Colors / 背景颜色 */
+  /**
+   * 文本颜色
+   * -------------------------------------------------------------------------- */
 
-  /*
-  --vp-c-bg: #fff;
-  --vp-c-bg-alt: #f6f6f7;
-  --vp-c-bg-elv: #fff;
-  --vp-c-bg-soft: #f6f6f7;
-  */
+  --vp-c-text-1: rgba(60, 60, 67); /* 主要文本 */
+  --vp-c-text-2: rgba(60, 60, 67, 0.78); /* 次要文本 */
+  --vp-c-text-3: rgba(60, 60, 67, 0.56); /* 辅助文本 */
 
-  /** Text Colors / 文本颜色 */
+  /**
+   * 背景色
+   * -------------------------------------------------------------------------- */
 
-  /*
-  --vp-c-text-1: rgba(60, 60, 67);
-  --vp-c-text-2: rgba(60, 60, 67, 0.78);
-  --vp-c-text-3: rgba(60, 60, 67, 0.56);
-  */
+  --vp-c-bg: #fff; /* 主体背景 */
+  --vp-nav-bg-color: #fff; /* 导航栏背景 */
+  --vp-nav-screen-bg-color: #fff; /* 移动端导航栏 */
+  --vp-local-nav-bg-color: #fff; /* 页面内导航栏 */
+  --vp-sidebar-bg-color: #f6f6f7; /* 侧边栏背景 */
+  --vp-code-block-bg: #f6f8fa; /* 代码块背景 */
 }
 
-/** Dark Mode / 深色模式 */
-
 [data-theme="dark"] {
-  /*
-  --vp-c-brand-1: #8cccd5;
-  --vp-c-brand-2: #6aa1b7;
-  --vp-c-brand-3: #5086a1;
-  --vp-c-brand-soft: rgba(131, 208, 218, 0.314);
-  */
+  /**
+   * 主题色
+   * -------------------------------------------------------------------------- */
 
-  /*
-  --vp-c-bg: #1b1b1f;
-  --vp-c-bg-alt: #161618;
-  --vp-c-bg-elv: #202127;
-  --vp-c-bg-soft: #202127;
-  */
+  --vp-c-brand-1: rgba(44, 183, 242, 1); /* 链接颜色、强调色 */
+  --vp-c-brand-2: rgba(29, 159, 223, 1); /* 链接、按钮 hover 颜色 */
+  --vp-c-brand-3: rgba(23, 123, 172, 1); /* 背景色、边框色 */
+  --vp-c-brand-soft: rgba(152, 224, 255, 0.28); /* 辅助色 */
 
-  /*
-  --vp-c-text-1: rgba(255, 255, 245, 0.86);
-  --vp-c-text-2: rgba(235, 235, 245, 0.6);
-  --vp-c-text-3: rgba(235, 235, 245, 0.38);
-  */
+  /**
+   * 文本颜色
+   * -------------------------------------------------------------------------- */
+
+  --vp-c-text-1: rgba(255, 255, 245, 0.86); /* 主要文本 */
+  --vp-c-text-2: rgba(235, 235, 245, 0.6); /* 次要文本 */
+  --vp-c-text-3: rgba(235, 235, 245, 0.38); /* 辅助文本 */
+
+  /**
+   * 背景色
+   * -------------------------------------------------------------------------- */
+
+  --vp-c-bg: #1b1b1f; /* 主体背景 */
+  --vp-nav-bg-color: #1b1b1f; /* 导航栏背景 */
+  --vp-nav-screen-bg-color: #1b1b1f; /* 移动端导航栏 */
+  --vp-local-nav-bg-color: #1b1b1f; /* 页面内导航栏 */
+  --vp-sidebar-bg-color: #161618; /* 侧边栏背景 */
+  --vp-code-block-bg: #202127; /* 代码块背景 */
+}
+
+a:focus,
+.btn:focus,
+.nav-link:focus {
+  outline: 0.25rem solid var(--vp-c-brand-2);
+  outline-offset: 0.25rem;
+}
+
+:is(
+  .vp-external-link-icon,
+  .vp-doc a[href*="://"],
+  .vp-doc a[target="_blank"]
+)::after {
+  --icon: url("data:image/svg+xml,%3Csvg xmlns='http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg' width='1em' height='1em' viewBox='0 0 24 24'%3E%3Cpath fill='%23000' d='M21 9a1 1 0 0 1-2 0V6.414l-5.293 5.293a.999.999 0 1 1-1.414-1.414L17.586 5H15a1 1 0 0 1 0-2h5a.997.997 0 0 1 1 1ZM10 6H7a.997.997 0 0 0-1 1v10a1 1 0 0 0 1 1h10a1 1 0 0 0 1-1v-3a1 1 0 0 1 2 0v3a3 3 0 0 1-3 3H7a3 3 0 0 1-3-3V7a3 3 0 0 1 3-3h3a1 1 0 0 1 0 2'%2F%3E%3C%2Fsvg%3E");
+  width: 16px;
+  height: 14px;
+  margin-top: -1px;
+  margin-left: 4px;
 }
