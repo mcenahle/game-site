@@ -22,15 +22,22 @@ export default defineUserConfig({
 
   head: [["link", { rel: "icon", type: "image/ico", href: "/favicon.ico" }]],
 
-  lastUpdated: false,
-  contributors: false,
-
-  llmstxt: true,
-
   bundler: viteBundler(),
   shouldPrefetch: false,
 
-  theme: plumeTheme(),
+  theme: plumeTheme({
+    llmstxt: {
+      locale: "all",
+      llmsTxtTemplateGetter: {
+        description: (_, { currentLocale }) => {
+          return currentLocale === "/"
+            ? "An official website of the Mcenahle Game."
+            : "An official website of the Mcenahle Game.";
+        },
+        details: "",
+      },
+    },
+  }),
 
   plugins: [
     redirectPlugin({
