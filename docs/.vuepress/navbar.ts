@@ -26,4 +26,6 @@ export default defineNavbarConfig([
       },
     ],
   },
+  { text: "下载游戏", link: "https://github.com/mcenahle/game/releases" },
+  { text: "Ren'Py", link: "https://renpy.org" },
 ]);
