@@ -86,3 +86,12 @@ a:focus,
 pre {
   overflow: auto;
 }
+
+.vp-button.medium.download {
+  background: linear-gradient(135deg, #f1c709 0%, #a88900 100%);
+  color: white;
+  border: none;
+  &:hover {
+    background: linear-gradient(-45deg, #f1c709 0%, #a88900 100%);
+  }
+}
