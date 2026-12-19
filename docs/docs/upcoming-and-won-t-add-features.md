@@ -15,7 +15,6 @@ permalink: /docs/upcoming-and-won-t-add-features/
 ### （二）自动化构建&发布
 
 1. 支持网页版本的自动化构建并发布发行版。（在 0.0.3 发布时 [末次提及](https://github.com/mcenahle/game/releases/tag/v0.0.3)，加入日期待定）
-
 2. 为加快下载速度，计划每次发布版本后，在 ci 中增加同步至 Cloudflare R2 对象存储。
 
 ### （三）游戏更新策略
@@ -27,5 +26,4 @@ permalink: /docs/upcoming-and-won-t-add-features/
 ### 自动化构建&发布
 
 1. 上架应用商店。
-
 2. 变为商业软件。
