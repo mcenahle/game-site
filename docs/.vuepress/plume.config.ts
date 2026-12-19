@@ -19,9 +19,10 @@ import navbar from "./navbar";
  */
 export default defineThemeConfig({
   logo: "/icon.ico",
-  docsRepo: 'https://github.com/mcenahle/game-site',
-  docsBranch: 'main',
-  docsDir: 'docs',
+  docsRepo: "https://github.com/mcenahle/game-site",
+  docsBranch: "main",
+  docsDir: "docs",
+  outline: [2, 6],
 
   social: [{ icon: "github", link: "/" }],
 
