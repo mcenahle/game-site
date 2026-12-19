@@ -27,7 +27,7 @@ export default defineThemeConfig({
   lastUpdated: false,
   contributors: false,
 
-  social: [{ icon: "github", link: "/" }],
+  social: [{ icon: "github", link: "https://github.com/mcenahle/game-site/" }],
 
   /**
    * @see https://theme-plume.vuejs.press/config/theme/#profile
