@@ -38,7 +38,14 @@ const demoDoc = defineCollection({
   dir: "docs",
   linkPrefix: "/docs/",
   title: "关于游戏",
-  sidebar: ["get-started", "open-source"],
+  sidebar: [
+    "get-started",
+    "open-source",
+    "license",
+    "support-os",
+    "upcoming-and-won-t-add-features",
+    "status",
+  ],
   // 根据文件结构自动生成侧边栏
   // sidebar: 'auto',
 });
