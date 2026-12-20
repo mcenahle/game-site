@@ -43,7 +43,7 @@ export default defineUserConfig({
     redirectPlugin({
       config: {
         "/support-os/": "/docs/support-os/",
-        "/releases/": "/blog/categories/?id=23093b",
+        "/blog/releases/": "/blog/categories/?id=23093b",
       },
     }),
   ],
