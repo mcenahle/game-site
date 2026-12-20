@@ -43,7 +43,7 @@ export default defineUserConfig({
     redirectPlugin({
       config: {
         "/support-os/": "/docs/support-os/",
-        "/baz.html": "https://example.com/qux.html",
+        "/releases/": "/blog/categories/?id=23093b",
       },
     }),
   ],
