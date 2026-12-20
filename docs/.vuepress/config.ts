@@ -42,7 +42,7 @@ export default defineUserConfig({
   plugins: [
     redirectPlugin({
       config: {
-        "/foo.html": "/bar.html",
+        "/support-os/": "/docs/support-os/",
         "/baz.html": "https://example.com/qux.html",
       },
     }),
