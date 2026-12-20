@@ -12,4 +12,4 @@ permalink: /docs/open-source/
 
 如有第三方资源，则仍受其各自许可证和条款的约束。
 
-![游戏开源详解](/images/游戏开源详解.avif)
+![游戏开源详解](/images/游戏开源详解.webp)
