@@ -41,10 +41,11 @@ const demoDoc = defineCollection({
   title: "关于游戏",
   sidebar: [
     "get-started",
-    "open-source",
-    "license",
     "support-os",
     "upcoming-and-won-t-add-features",
+    "ost",
+    "open-source",
+    "license",
     "status",
   ],
   // 根据文件结构自动生成侧边栏
